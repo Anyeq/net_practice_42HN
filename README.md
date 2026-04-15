@@ -78,6 +78,106 @@ A routing entry could contain this information:
 Example:
 192.168.2.0/24 → 10.0.0.1
 
+### OSI Layers
+
+The OSI model describes how data moves from one device to another.
+It has 7 layers, from physical signals up to applications.
+
+1. Physical Layer
+Transmits raw bits (0s and 1s) over a physical medium.
+
+Examples:
+Cables (Ethernet, fiber, coax)
+Electrical signals
+Hubs
+Network interface physical connectors
+
+2. Data Link Layer
+Moves frames between devices in the same network.
+Handles MAC addresses and error detection.
+
+Examples:
+Switches
+MAC addresses
+Ethernet frames
+ARP
+
+3. Network Layer
+Routes packets between different networks.
+
+Examples:
+Routers
+IP addresses
+Routing tables
+ICMP (ping)
+
+4. Transport Layer
+Provides end‑to‑end communication between applications.
+
+Examples:
+TCP (reliable)
+UDP (fast, no guarantee)
+Ports (80, 443, 22, etc.)
+
+5. Session Layer
+Manages sessions between applications.
+
+Examples:
+Authentication sessions
+API sessions
+Checkpointing
+
+6. Presentation Layer
+Translates, encrypts, compresses data.
+
+Examples:
+SSL/TLS
+Data formats (JSON, XML)
+Encryption/decryption
+
+7. Application Layer
+Provides services directly to the user or software.
+
+Examples:
+HTTP
+DNS
+FTP
+SMTP
+
+### Network Devices (Router and Switch)
+
+1. Routers
+
+A router connects multiple networks and decides where packets should go.
+It uses IP addresses and routing tables to forward traffic between subnets.
+
+What a router does:
+Connects different networks (e.g., home LAN ↔ Internet)
+Uses IP addresses
+Chooses the best path for packets
+Forwards packets to the next hop
+Can perform NAT, firewalling, DHCP (in real life)
+
+Example:
+Home router connects:
+192.168.1.x → the Internet.
+
+2. Switch
+
+A switch connects devices inside the same LAN.
+It uses MAC addresses to forward frames only to the correct port.
+
+What a switch does:
+Connects devices within one subnet
+Uses MAC addresses
+Builds a MAC address table
+Sends frames only to the correct device
+Reduces unnecessary traffic
+
+Example:
+A switch connects:
+PC1 ↔ PC2 ↔ PC3 inside 192.168.1.0/24.
+
 ## Submission Details
 On the root there is 10 json files that contain the configuration of each level (level 1 - 10) that successfully passed.
 
