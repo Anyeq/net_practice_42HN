@@ -1,0 +1,37 @@
+*This project has been created as part of 42 curriculum by asando.*
+
+# NetPractice
+
+## Desciption
+
+**NetPractice** is an exercise that teach us to understand the basic of Networking, in this project we are going to configure IP-Address, connect devices through a router, and understand the role of gateway within network.
+
+## Instruction
+
+**Note** : This Project was done using net_practice.1.9 at any time the subject could change
+
+To be able to do the project. Do the following step:
+
+1. Download the provided net_practice.1.9.tgz file on the subject page (NetPractice) on Intra
+2. Extract the zip file using `tar -xzf net_practice.1.9.tgz`
+3. Go inside the folder net_practice.1.9
+4. Run `bash run.sh` it will open the browser and the program will run on your browser
+5. Choose Training for training purpose or Evaluation for evaluation session
+6. For getting json file for submission click on Get my config button
+
+## Resources
+- [IBM Documentation](https://www.ibm.com/docs/en/aix/7.2.0?topic=protocol-tcpip-addressing) - TCP/IP Addressing
+- [Elektronik-Kompendium](https://www.elektronik-kompendium.de/sites/net/0907201.htm) - Subnet Masks
+- [Wikipedia](https://de.wikipedia.org/wiki/Subnetz) - Subnet Masks
+- [Wikipedia](https://en.wikipedia.org/wiki/Default_gateway) - Default gateways
+- [PowerCert Animated Videos](https://www.youtube.com/watch?v=s_Ntt6eTn94&list=PLCXqoZAc8-tzD5N5oCyIyEcMg_NDs6o7C) - Animated videos about Network devices (Routers, Switches, Hub) and networking
+- [Routers and Switches]
+- [GeeksforGeeks](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/) - OSI Layers
+
+## Submission Details
+On the root there is 10 json files that contain the configuration of each level (level 1 - 10) that successfully passed.
+
+## Author
+| Login | Profile |
+|---|---|
+|asando | 42 Student |
