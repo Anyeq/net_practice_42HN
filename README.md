@@ -25,7 +25,6 @@ To be able to do the project. Do the following step:
 - [Wikipedia](https://de.wikipedia.org/wiki/Subnetz) - Subnet Masks
 - [Wikipedia](https://en.wikipedia.org/wiki/Default_gateway) - Default gateways
 - [PowerCert Animated Videos](https://www.youtube.com/watch?v=s_Ntt6eTn94&list=PLCXqoZAc8-tzD5N5oCyIyEcMg_NDs6o7C) - Animated videos about Network devices (Routers, Switches, Hub) and networking
-- [Routers and Switches]
 - [GeeksforGeeks](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/) - OSI Layers
 
 ### TCP/IP Addressing
@@ -55,7 +54,29 @@ Examples:
 
 CIDR notation (/24) is simply the count of network bits.
 
+### Default gateways
 
+A default gateway is the router a host uses to reach other networks.
+
+Example:
+Host: 10.0.0.5/24  
+Gateway: 10.0.0.1
+
+If the destination is not in 10.0.0.x, the packet goes to the gateway.
+
+### Routing Tables
+
+Routers use routing tables to decide where to send packets.
+
+A routing entry could contain this information:
+
+1. Destination network
+2. Subnet mask
+3. Next hop (router IP)
+4. Interface
+
+Example:
+192.168.2.0/24 → 10.0.0.1
 
 ## Submission Details
 On the root there is 10 json files that contain the configuration of each level (level 1 - 10) that successfully passed.
