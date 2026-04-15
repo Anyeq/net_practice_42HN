@@ -17,7 +17,7 @@ To be able to do the project. Do the following step:
 3. Go inside the folder net_practice.1.9
 4. Run `bash run.sh` it will open the browser and the program will run on your browser
 5. Choose Training for training purpose or Evaluation for evaluation session
-6. For getting json file for submission click on Get my config button
+6. To export configuration for submission requirement click on Get my config button on each level after successfully complete the task
 
 ## Resources
 - [IBM Documentation](https://www.ibm.com/docs/en/aix/7.2.0?topic=protocol-tcpip-addressing) - TCP/IP Addressing
@@ -27,6 +27,35 @@ To be able to do the project. Do the following step:
 - [PowerCert Animated Videos](https://www.youtube.com/watch?v=s_Ntt6eTn94&list=PLCXqoZAc8-tzD5N5oCyIyEcMg_NDs6o7C) - Animated videos about Network devices (Routers, Switches, Hub) and networking
 - [Routers and Switches]
 - [GeeksforGeeks](https://www.geeksforgeeks.org/computer-networks/open-systems-interconnection-model-osi/) - OSI Layers
+
+### TCP/IP Addressing
+
+TCP/IP addressing assigns every device a unique IP address so data can be routed across networks. It uses network + host structure, subnet masks, and routing rules to deliver packets to the correct destination.
+
+An IP address is a 32‑bit number (IPv4) that identifies a device on a network.
+
+It has two parts:
+Network portion — identifies the subnet
+Host portion — identifies the device within that subnet
+
+Example:
+192.168.1.42 with mask /24
+
+Network: 192.168.1.0
+Host: 42
+
+### Subnet Masks
+
+The subnet mask defines how many bits belong to the network.
+
+Examples:
+/24 → 255.255.255.0
+/16 → 255.255.0.0
+/30 → 255.255.255.252
+
+CIDR notation (/24) is simply the count of network bits.
+
+
 
 ## Submission Details
 On the root there is 10 json files that contain the configuration of each level (level 1 - 10) that successfully passed.
